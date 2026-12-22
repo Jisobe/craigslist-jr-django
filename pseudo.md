@@ -21,6 +21,3 @@
   -picture(opt)
   -post date(req)
   -delivery or pick-up()
-## Admin
--Username:admin
--pass:admin
